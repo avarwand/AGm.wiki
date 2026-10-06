@@ -4,19 +4,15 @@
 
 ### "Git not found" at the bottom right
 
-Git is not installed or not on the `PATH`. Install [Git for Windows](https://git-scm.com/download/win) (or Git for your system) and restart AGm.
+Git is not installed or not on the `PATH`. Install [Git for Windows](https://git-scm.com/download/win) and restart AGm.
 
-### PyQt5 cannot be installed
+### The MSI installation fails
 
-```bash
-pip install PyQt5
-```
+Installing with the MSI may need administrator rights. Ask your administrator, or use the portable EXE, which needs no installation.
 
-On Linux you can also use `sudo apt install python3-pyqt5`. On very new Python versions PyQt5 wheels may not be available yet, use a supported Python version or the Windows EXE.
+### "Windows protected your PC"
 
-### Windows: "Windows protected your PC"
-
-The EXE is not code-signed. Click **More info → Run anyway**.
+Click **More info → Run anyway**.
 
 ---
 
@@ -54,7 +50,7 @@ The tag box must be ticked, a tag name entered, exactly one repository checked, 
 
 * the public key is not added to your GitHub / GitLab account, or
 * the key is not loaded into ssh-agent, or
-* on Windows, Git uses its own `ssh.exe`.
+* Git uses its own `ssh.exe` instead of Windows OpenSSH (step 6 of the assistant).
 
 Open **SSH → SSH Setup Assistant** and work through steps 3 to 8.
 
@@ -62,7 +58,7 @@ Open **SSH → SSH Setup Assistant** and work through steps 3 to 8.
 
 The server's key in `~/.ssh/known_hosts` does not match. Remove the old entry:
 
-```bash
+```powershell
 ssh-keygen -R github.com
 ```
 
@@ -82,7 +78,7 @@ AGm fixes this automatically with `git push --set-upstream <remote> <branch>`.
 
 The removed commits were already pushed. Only if you really want to overwrite the remote history:
 
-```bash
+```powershell
 git push --force-with-lease
 ```
 
@@ -131,8 +127,10 @@ Start-Service ssh-agent
 
 AGm fixes the permissions automatically. Manually:
 
-* Windows: `icacls <key> /inheritance:r` and `icacls <key> /grant:r %USERNAME%:F`
-* Linux / macOS: `chmod 600 <key>`
+```powershell
+icacls <key> /inheritance:r
+icacls <key> /grant:r %USERNAME%:F
+```
 
 ---
 

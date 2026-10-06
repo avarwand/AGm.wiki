@@ -64,7 +64,7 @@ The window lists all entries of `.gitmodules` (number, name / key, path). Use th
 | 6/7 | Delete the submodule folder |
 | 7/7 | `git rm --cached <path>` |
 
-Read-only files (common on Windows) are handled automatically.
+Read-only files are handled automatically.
 
 **Afterwards:**
 

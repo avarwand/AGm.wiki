@@ -36,7 +36,7 @@ A stored passphrase is supplied automatically from the start, so you are not ask
 
 ### How it works
 
-AGm passes the passphrase through the `SSH_ASKPASS` mechanism of OpenSSH: a small temporary helper script reads it from an environment variable. The passphrase never appears on the command line, and the helper is deleted right after the command. On Windows this also means that no console window appears.
+AGm passes the passphrase through the `SSH_ASKPASS` mechanism of OpenSSH: a small temporary helper reads it from an environment variable. The passphrase never appears on the command line, the helper is deleted right after the command, and no console window appears.
 
 ---
 

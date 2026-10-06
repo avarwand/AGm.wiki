@@ -46,7 +46,7 @@ If nobody answers within 15 minutes, the repository is skipped.
 
 ### Use Git LFS
 
-```bash
+```powershell
 git lfs install
 git lfs track "*.mp4"
 git add .gitattributes
@@ -54,7 +54,7 @@ git add .gitattributes
 
 ### Remove the file from the next commit
 
-```bash
+```powershell
 git rm --cached path/to/file
 echo "path/to/file" >> .gitignore
 git commit --amend
@@ -62,7 +62,7 @@ git commit --amend
 
 ### The file is already in an older commit
 
-```bash
+```powershell
 git lfs migrate import --include="path/to/file"
 ```
 

@@ -11,7 +11,7 @@ AGm stores profiles, credentials and UI settings in one file.
 | `agmconf` | `~/.agm/agmconf` | The configuration |
 | `.agmpointer` | `~/.agm/.agmpointer` | Remembers which config file is active |
 
-`~` is your home folder, for example `C:\Users\<name>\.agm\` on Windows or `/home/<name>/.agm/` on Linux. On Windows the `.agm` folder and the pointer file are hidden.
+`~` is your user folder, so the full default path is `C:\Users\<name>\.agm\agmconf`. The `.agm` folder and the pointer file are hidden.
 
 The active path is shown in **Help → Manual and Info → Config location**.
 

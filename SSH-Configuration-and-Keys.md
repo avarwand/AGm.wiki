@@ -14,9 +14,9 @@ The **SSH** menu has three entries:
 
 ### 📁 SSH Directory
 
-The folder where your keys are stored. Default: `~/.ssh` (for example `C:\Users\<name>\.ssh`).
+The folder where your keys are stored. Default: `C:\Users\<name>\.ssh`.
 
-* **Check Path**: checks whether the folder exists and offers to create it (on Linux / macOS with the permissions `700` that SSH requires)
+* **Check Path**: checks whether the folder exists and offers to create it
 * **Change the path**: choose another folder. The choice is **saved** in the config file and used by all SSH dialogs.
 
 ### 🔌 OpenSSH Service
@@ -24,8 +24,7 @@ The folder where your keys are stored. Default: `~/.ssh` (for example `C:\Users\
 **🔍 Check if OpenSSH is Available** shows:
 
 * the OpenSSH version, or a hint how to install it,
-* on Windows: whether the ssh-agent service is running and its startup type. If it is not running or not set to *Automatic*, the button **▶ Set ssh-agent to Automatic & Start (Admin)** appears,
-* on Linux / macOS: whether an ssh-agent process is running.
+* whether the Windows ssh-agent service is running and its startup type. If it is not running or not set to *Automatic*, the button **▶ Set ssh-agent to Automatic & Start (Admin)** appears,
 
 ### 🔑 SSH Key Management
 

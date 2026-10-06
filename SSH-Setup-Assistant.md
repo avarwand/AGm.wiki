@@ -18,9 +18,9 @@ Shows the Git version. If Git is missing: install [Git for Windows](https://git-
 
 ### 2. OpenSSH client
 
-Checks `ssh`, `ssh-keygen` and `ssh-add`. On Windows AGm prefers the built-in Windows OpenSSH (`C:\Windows\System32\OpenSSH\`), because only that one talks to the Windows ssh-agent service.
+Checks `ssh`, `ssh-keygen` and `ssh-add`. AGm prefers the built-in Windows OpenSSH (`C:\Windows\System32\OpenSSH\`), because only that one talks to the Windows ssh-agent service.
 
-If it is missing on Windows: **Install OpenSSH (Admin)…** runs (with an administrator prompt):
+If it is missing: **Install OpenSSH (Admin)…** runs (with an administrator prompt):
 
 ```powershell
 Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0
@@ -30,17 +30,11 @@ or install it via *Settings → System → Optional features → OpenSSH Client*
 
 ### 3. ssh-agent service: Automatic + Running
 
-On Windows the ssh-agent is a service that is disabled by default. **Enable & Start (Admin)** runs, with an administrator prompt (UAC):
+The ssh-agent is a Windows service that is disabled by default. **Enable & Start (Admin)** runs, with an administrator prompt (UAC):
 
 ```powershell
 Get-Service ssh-agent | Set-Service -StartupType Automatic
 Start-Service ssh-agent
-```
-
-On Linux / macOS AGm checks whether an agent is reachable (`SSH_AUTH_SOCK`). If not, start one before AGm:
-
-```bash
-eval "$(ssh-agent -s)"
 ```
 
 ### 4. SSH key pair
@@ -54,17 +48,17 @@ Lists the keys found in your SSH directory and in `~/.ssh/config`. Select the ke
 
 **ssh-add selected key** runs, inside the key's folder:
 
-```bash
+```powershell
 ssh-add <Private-Key-Name>
 ```
 
-If the key has a passphrase, AGm asks for it. If OpenSSH refuses the key because its file permissions are too open (`UNPROTECTED PRIVATE KEY FILE`), AGm restricts the permissions automatically (Windows: `icacls`, Linux / macOS: `chmod 600`) and tries again.
+If the key has a passphrase, AGm asks for it. If OpenSSH refuses the key because its file permissions are too open (`UNPROTECTED PRIVATE KEY FILE`), AGm restricts the permissions automatically with `icacls` and tries again.
 
-### 6. Git uses Windows OpenSSH (Windows only)
+### 6. Git uses Windows OpenSSH
 
 Git for Windows ships its own `ssh.exe`, which **cannot see** keys in the Windows ssh-agent. **Configure** runs:
 
-```bash
+```powershell
 git config --global core.sshCommand "C:/Windows/System32/OpenSSH/ssh.exe"
 ```
 
@@ -80,7 +74,7 @@ Paste the key there and save it.
 
 Choose the server (`github.com`, `gitlab.com`, `bitbucket.org` or a Host alias from your `~/.ssh/config`) and click **▶ Test**. AGm runs:
 
-```bash
+```powershell
 ssh -T git@github.com
 ```
 

@@ -6,7 +6,7 @@ Yes, download it from the [Releases page](https://github.com/avarwand/AGm/releas
 
 ### Which operating systems are supported?
 
-The EXE runs on Windows. The Python script runs on Windows, Linux and macOS (Python 3.8+ with PyQt5). The SSH service helpers (Install OpenSSH, Enable & Start ssh-agent, `core.sshCommand`) are Windows features. On Linux and macOS these steps are not needed or done by your system.
+AGm is made for Windows 10 and Windows 11. It is available as an MSI installer and as a portable EXE, see [Installation](Installation).
 
 ### Does AGm replace Git?
 

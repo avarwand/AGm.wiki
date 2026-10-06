@@ -52,7 +52,7 @@ Directly after the reset the log shows the previous commit:
 
 Run this in the [CLI Window](CLI-Window):
 
-```bash
+```powershell
 git reset --hard ORIG_HEAD
 ```
 

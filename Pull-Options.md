@@ -48,7 +48,7 @@ If the branches have diverged, Git stops without merging or rebasing, and nothin
 
 **⚡ Pull → Stage → Commit → Push** uses a plain `git pull`, so Git's own configuration decides between merge and rebase (`pull.rebase`, `pull.ff`). If Git asks you to choose a strategy, set it once, for example:
 
-```bash
+```powershell
 git config --global pull.rebase false   # merge (like --no-rebase)
 ```
 

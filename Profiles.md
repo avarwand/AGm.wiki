@@ -115,7 +115,7 @@ If the remote name or URL changed, it is saved in the profile and shown in the p
 
 ## Open the folder
 
-**Double-click** a profile row to open the repository folder in Explorer (Windows), Finder (macOS) or the default file manager (Linux, `xdg-open`).
+**Double-click** a profile row to open the repository folder in Windows Explorer.
 
 ---
 

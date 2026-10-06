@@ -50,7 +50,7 @@ A coloured, readable version of `git diff <old> <new>`.
 | 📄 **File header** | One bar per changed file |
 | ℹ️ **Blob change** | Old → new object ID and the file mode explained in words (regular file, executable file, symbolic link, gitlink (submodule)) |
 | 📤 / 📥 **Old / new file** | Including "file was created" / "file was deleted" |
-| 🔍 **Hunk header** | Translated to plain English, for example *Hunk, from line 12 in 'app.py', 4 old line(s) → line 12, 6 new line(s)* |
+| 🔍 **Hunk header** | Translated to plain English, for example *Hunk, from line 12 in 'index.html', 4 old line(s) → line 12, 6 new line(s)* |
 | Added lines | Green background, `+` |
 | Removed lines | Red background, `-` |
 | Context lines | Grey |
