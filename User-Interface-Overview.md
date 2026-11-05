@@ -32,7 +32,7 @@
 | **SSH** | SSH Setup Assistant (new computer)…, Config the SSH…, Manage SSH Keys… |
 | **Profiles** | Add Profile… (`Ctrl+N`), Select All (`Ctrl+A`), Select None (`Ctrl+Shift+D`) |
 | **Git** | Git Identity (user.name / user.email)… |
-| **Help** | Settings…, Manual and Info |
+| **Help** | Settings…, Manual and Info (with **Check for Updates**, see [Updates](Updates)) |
 
 While an operation is running, the whole menu bar and all operation buttons are disabled. Only **🛑 Stop** stays active.
 
@@ -78,6 +78,14 @@ The right panel scrolls horizontally if the window is too narrow, so button labe
 ## Status bar
 
 The bottom line shows short messages, for example `Ready • 12 profiles loaded`, `Running operation…` or `Config saved → <path>`.
+
+---
+
+## Small screens
+
+AGm uses the real Windows display scaling and shrinks its interface automatically on small screens, so everything fits. Large monitors stay unchanged. You can also choose a fixed **Interface size** in **Help → Settings… → 🖥 Display**, see [Settings](Settings#-display).
+
+Windows that are still too big for the screen get a **scroll bar**, so every button stays reachable.
 
 ---
 

@@ -42,6 +42,18 @@ More than one repository is checked. Tags work with exactly one repository.
 
 The tag box must be ticked, a tag name entered, exactly one repository checked, and that repository must be clean (green).
 
+### AGm does not fit on the screen
+
+Open **Help → Settings… → 🖥 Display**, choose a smaller **Interface size** (or *Automatic*) and restart AGm. Windows that are still too big get a scroll bar.
+
+### Repositories on a USB stick turn red with "dubious ownership"
+
+Fixed in 1.5.2.1: AGm marks the repositories of its profiles as safe automatically. Click **Refresh**. If the error still appears, update Git for Windows.
+
+### "Check for Updates" shows an error
+
+AGm could not reach GitHub. Check your internet connection, firewall or proxy, and try again later. You can always look at the [Releases page](https://github.com/avarwand/AGm/releases) yourself.
+
 ---
 
 ## Push / Pull
@@ -66,9 +78,17 @@ ssh-keygen -R github.com
 
 GitHub no longer accepts account passwords for Git. Create a **personal access token** and enter it as the password.
 
+### A "Connect to GitHub" window appears
+
+Not from AGm anymore: since 1.5.2.1, AGm switches off the windows of the Git Credential Manager and asks for passwords and tokens itself. If you still see such a window, it comes from another program, such as Git in a terminal.
+
+### Clone: "5 wrong attempts, the clone was cancelled"
+
+The passphrase or password was rejected 5 times, so AGm removed the files of the clone. Check the key or token and start the clone again. For GitHub over HTTPS use a **personal access token**, not your account password.
+
 ### Wrong stored credentials / passphrase
 
-AGm asks again automatically when the stored value is rejected. The new value replaces the old one if **Remember** is ticked.
+AGm asks again automatically when the stored value is rejected. The new value replaces the old one if **Remember** is ticked. To remove a saved value, use **Forget** in **✎ Edit** profile.
 
 ### "has no upstream branch"
 

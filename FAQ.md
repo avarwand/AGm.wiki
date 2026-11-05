@@ -40,6 +40,14 @@ The parent records which commit of the submodule it uses. Check both and commit 
 
 Yes, AGm works with any Git server. The large-file limits (50 / 100 MB) follow GitHub's rules, other servers may have different limits.
 
+### Does AGm go online?
+
+Only when you use a function that needs it. **Pull, Push, Fetch, Clone** and the **SSH test** connect to your own Git servers. The **update check** asks GitHub for the latest release, only when you click **Check for Updates** or have switched on the automatic check. AGm collects no data. See [Updates](Updates).
+
+### AGm is too big for my laptop screen
+
+AGm shrinks automatically on small screens. If you want it even smaller or larger, choose an **Interface size** in **Help → Settings… → 🖥 Display** and restart AGm. See [Settings](Settings#-display).
+
 ### Where are my settings?
 
 In `~/.agm/agmconf` unless you chose another file. See [Configuration File](Configuration-File).

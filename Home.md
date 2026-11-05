@@ -1,6 +1,6 @@
 <div align="center">
 
-# AGm 1.4.75
+# AGm 1.5.2.1
 <br>
 
 </div>
@@ -10,7 +10,7 @@
 Check the repositories you want, click an operation (Status, Pull, Push, Stage → Commit → Push, …) and AGm runs it on every checked repository, one after the other, with a coloured live log and a progress bar.
 
 
-**Download:** [Releases page](https://github.com/avarwand/AGm/releases/tag/v1.4.75.1)
+**Download:** [Releases page](https://github.com/avarwand/AGm/releases/tag/v1.5.2.1)
 
 ---
 
@@ -23,13 +23,22 @@ Check the repositories you want, click an operation (Status, Pull, Push, Stage �
 | **Commit and tags** | Automatic date/time commit message or your own message, optional tag on the new commit or on the current commit. |
 | **History tools** | Visual commit picker, coloured side-by-side line numbered diff, Git Reset (soft / mixed / hard) with safety checks. |
 | **Submodules** | Correct processing order for parent repositories and submodules, Submodule Add with ghost-state repair, clean 7-step Submodule Remove. |
-| **Clone** | Clone over SSH with branch, depth, submodules and passphrase support. |
+| **Clone** | Clone over SSH or HTTPS with branch, depth and submodules. Credentials are asked only if needed, before the clone starts, with up to 5 attempts. |
 | **Safety** | Large-file check before every push (≥ 50 MB warning, ≥ 100 MB blocking), confirmations for push and stash pop. |
-| **Authentication** | SSH key passphrase and HTTPS username / token dialogs, stored per profile on request. |
+| **Authentication** | SSH key passphrase and HTTPS username / token dialogs, stored per profile on request, with a **Forget** button. No "Connect to GitHub" popups. |
 | **SSH tools** | SSH Setup Assistant for a new computer, SSH key creation, key manager with undo, `~/.ssh/config` handling. |
+| **Git identity** | List of all identities on the computer, each one editable or removable, and **New identity** for any repository. |
 | **Auto-commit timer** | Commits all checked repositories with changes at a fixed interval. |
 | **CLI window** | A terminal with one tab per repository, autocomplete and history. |
-| **Customisation** | Fonts, sizes, line spacing, colours, CLI opacity, all saved in the config file. |
+| **Customisation** | Fonts, sizes, line spacing, colours, CLI opacity, and **Interface size** for small screens, all saved in the config file. |
+| **Updates** | **Check for Updates** button and an optional automatic check at startup. |
+| **USB and exFAT drives** | Repositories on exFAT / FAT32 drives work without "dubious ownership" errors. |
+
+---
+
+## New in 1.5.2.1
+
+Better display on small screens, a new **Interface size** setting, no more "Connect to GitHub" popups, a smarter **Clone** with HTTPS support, exFAT / FAT32 support, an **update check**, a new **Git Identity** window, and more. See the [Release Notes](Release-Notes).
 
 ---
 

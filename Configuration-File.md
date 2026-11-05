@@ -23,7 +23,7 @@ The file contains JSON, **Base64 encoded**:
 
 ```json
 {
-  "agm_version": "1.4.75.1",
+  "agm_version": "1.5.2.1",
   "profiles": [
     {
       "name": "My Project",
@@ -38,7 +38,8 @@ The file contains JSON, **Base64 encoded**:
     "log_zoom": 7,
     "log_spacing": 100,
     "cli_opacity": 1.0,
-    "ssh_directory": "C:/Users/me/.ssh"
+    "ssh_directory": "C:/Users/me/.ssh",
+    "ui_scale": "auto"
   }
 }
 ```
@@ -80,3 +81,15 @@ Copy the config file to the new computer and load it with **Load Config…**. Ch
 ### Missing active file
 
 If the file named in the pointer no longer exists, AGm falls back to `~/.agm/agmconf`.
+
+---
+
+## Update settings
+
+The settings of the update check (automatic check on or off, time of the last check, skipped version) are not part of the config file. They are stored per Windows user in:
+
+```
+C:\Users\<name>\.avarwand\agm\settings.json
+```
+
+See [Updates](Updates).

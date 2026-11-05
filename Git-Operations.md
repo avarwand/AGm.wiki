@@ -114,7 +114,7 @@ See [Clone a Repository](Clone-a-Repository).
 * **➕ Submodule Add / ➖ Submodule Remove**: [Submodules](Submodules). Both are disabled while a checked repository has uncommitted changes (red).
 * **🏷 Tag ▾**: [Commit Message and Tags](Commit-Message-and-Tags#tag-menu)
 * **🗑 Clear Log**: empties the Output Log (`Ctrl+L`)
-* **🛑 Stop**: stops the running operation immediately (`Esc`)
+* **🛑 Stop**: stops the running operation immediately (`Esc`). Stop also works for **Clone**, **Blame**, **Reset** and **Submodule Add**. AGm ends Git together with all its helper processes (for example `ssh.exe`), so no file stays locked.
 
 ---
 
@@ -150,6 +150,8 @@ Push  "My Project"  (2/5)  Writing objects 63%  ·  1.24 MiB/s   63%
 * overall percentage across all repositories
 
 Push, Pull, Fetch and Clone are tracked in detail. Other commands advance the bar per command.
+
+The text stays readable on the filled part of the bar as well as on the empty part.
 
 ---
 

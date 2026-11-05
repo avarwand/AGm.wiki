@@ -67,4 +67,8 @@ On the first start AGm:
 
 No console windows appear while AGm works, all Git processes run hidden in the background.
 
+On a small screen (for example a laptop with 125 % or 150 % Windows scaling) AGm shrinks its interface automatically so everything fits. See [Settings](Settings#-display).
+
+To be told about new versions, switch on **Check for updates automatically at startup** in **Help → Manual and Info**. See [Updates](Updates).
+
 Next step: [Getting Started](Getting-Started)

@@ -54,6 +54,14 @@ ssh-add <Private-Key-Name>
 
 If the key has a passphrase, AGm asks for it. If OpenSSH refuses the key because its file permissions are too open (`UNPROTECTED PRIVATE KEY FILE`), AGm restricts the permissions automatically with `icacls` and tries again.
 
+**Remove all keys** runs:
+
+```powershell
+ssh-add -D
+```
+
+It removes every key from ssh-agent. Afterwards the passphrase is asked again the next time a key is needed. This is useful on a shared computer, or to test that a passphrase still works.
+
 ### 6. Git uses Windows OpenSSH
 
 Git for Windows ships its own `ssh.exe`, which **cannot see** keys in the Windows ssh-agent. **Configure** runs:

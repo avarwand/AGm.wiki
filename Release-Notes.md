@@ -4,6 +4,29 @@ All downloads: [Releases page](https://github.com/avarwand/AGm/releases)
 
 ---
 
+## 1.5.2.1
+
+### New
+
+1. **Better display on small screens**: the real Windows scaling is used, and the interface shrinks automatically so everything fits (large monitors stay unchanged).
+2. New setting **"Interface size"** (Settings > Display): Automatic or a fixed size from 60 % to 150 %. See [Settings](Settings#-display).
+3. Windows that are too big for the screen get a **scroll bar**, so every button stays reachable.
+4. **No more "Connect to GitHub" popups**: AGm asks for passwords, tokens and passphrases itself. See [Authentication](Authentication#no-connect-to-github-popups).
+5. **Clone**: credentials are asked only if needed and before the clone starts.
+6. **Clone**: up to 5 attempts for a wrong passphrase or password; after the 5th, all created files are removed.
+7. **Clone**: HTTPS addresses are supported, and working credentials can be saved for the new profile. See [Clone a Repository](Clone-a-Repository).
+8. Repositories on **exFAT / FAT32 drives** no longer turn red with "dubious ownership". See [Profiles](Profiles#repositories-on-usb-sticks-and-exfat--fat32-drives).
+9. **Update check**: "Check for Updates" button and an optional automatic check at startup (once per 24 hours).
+10. **Update window** with new and installed version, release date, Download, Later and "Skip this version". See [Updates](Updates).
+11. **Git Identity**: list of all identities, each one can be edited or removed.
+12. **Git Identity**: "New identity" button to give any repository its own user. See [Git Identity](Git-Identity).
+13. **"Forget" button** in Edit Profile to remove a saved passphrase or password.
+14. **"Remove all keys"** button in the SSH Setup Assistant (ssh-add -D).
+15. **Progress bar** text stays readable on the filled part.
+16. The **Stop** button now also stops Clone, Blame, Reset and Submodule Add.
+
+---
+
 ## 1.4.75.1
 
 ### New

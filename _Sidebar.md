@@ -29,6 +29,7 @@
 * [Settings](Settings)
 * [Configuration File](Configuration-File)
 * [Keyboard Shortcuts](Keyboard-Shortcuts)
+* [Updates](Updates)
 
 **Help**
 * [Troubleshooting](Troubleshooting)

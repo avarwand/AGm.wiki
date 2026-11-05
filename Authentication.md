@@ -11,6 +11,14 @@ Which method is used depends on the remote URL:
 
 ---
 
+## No "Connect to GitHub" popups
+
+Git for Windows comes with the **Git Credential Manager**, which can open its own sign-in windows such as *"Connect to GitHub"*. AGm switches these windows off for all Git commands it runs. Instead, **AGm asks for passwords, tokens and passphrases itself**, in its own windows described below.
+
+Credentials that the Git Credential Manager has **already saved** in Windows are still used silently.
+
+---
+
 ## SSH
 
 ### Recommended: ssh-agent
@@ -61,8 +69,18 @@ Remembered usernames, passwords / tokens and SSH passphrases are saved **per pro
 
 > ⚠️ **Important:** they are only **Base64 encoded**, not encrypted. Anyone who can read your config file can decode them. Do not share your config file, and prefer ssh-agent or your system's Git credential manager on shared computers. You can always untick **Remember** to keep secrets in memory only for the current operation.
 
+### Forget saved secrets
+
+To remove a saved passphrase or password, select the profile, click **✎ Edit** and then **Forget** next to *🔐 Saved for this profile*. Click **OK** to confirm. AGm asks again the next time one is needed. See [Profiles](Profiles#edit-a-profile).
+
 ---
 
-## Clone, Submodule Add, Reset and other single commands
+## Clone
+
+Clone asks for the SSH passphrase or the HTTPS username and token **before the clone starts**, and only if the remote repository really needs it. A wrong entry can be corrected **up to 5 times**. Working credentials can be saved for the new profile. See [Clone a Repository](Clone-a-Repository#2-credentials-only-if-needed).
+
+---
+
+## Submodule Add, Reset and other single commands
 
 These commands also detect SSH authentication errors, ask for the passphrase in a simple dialog and retry once. The passphrase entered there is not stored.

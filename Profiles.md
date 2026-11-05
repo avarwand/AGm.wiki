@@ -60,6 +60,14 @@ Folders whose path already exists as a profile are skipped. The status bar repor
 
 Select exactly **one** row and click **✎ Edit**. You can change the name and the path.
 
+### Forget a saved passphrase or password
+
+If a passphrase, password or token is saved for this profile, the window shows:
+
+> 🔐 Saved for this profile: SSH passphrase, HTTPS username + password / token
+
+Click **Forget** and then **OK**. The saved secret is removed from AGm, and AGm asks again the next time one is needed. See [Authentication](Authentication).
+
 ## Remove profiles
 
 Select one or more rows and click **✕ Remove**. AGm lists the profiles and asks for confirmation. Only the profile is removed from AGm, the repository on disk is not touched.
@@ -81,6 +89,12 @@ for all profiles **in parallel** (up to 16 at the same time). `--no-optional-loc
 | 🟢 green name and background | Clean, nothing to commit |
 | 🔴 red name and background | Modified, staged or untracked files |
 | no colour | Not checked yet, or folder / repository not found |
+
+### Repositories on USB sticks and exFAT / FAT32 drives
+
+Drives formatted with exFAT or FAT32 (many USB sticks and external drives) do not record file ownership, so Git refuses to work there with *"detected dubious ownership"*, and such repositories used to turn red.
+
+AGm now handles this automatically: it marks **only the repositories of its own profiles** as safe, preferably just for the Git commands AGm runs itself (with older Git versions through the global `safe.directory` list). The repositories show their real status again.
 
 ---
 
