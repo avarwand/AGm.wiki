@@ -161,6 +161,29 @@ A Git process that produces **no output for 300 seconds** is stopped automatical
 
 ---
 
+## Background processing
+
+AGm never freezes while Git works:
+
+* **Every operation runs in the background.** Status, Pull, Push, Commit, the workflows, Clone, Reset, Blame, the submodule tools, CLI commands and the update check each run in their own background thread, and the window stays usable.
+* **Status colours are checked in parallel**: up to 16 repositories at the same time, depending on your computer. Each profile is coloured as soon as its result arrives. The check uses `--no-optional-locks`, so it never waits for or blocks a running Git operation.
+* **Repositories are processed one after the other, on purpose.** This keeps the [processing order](#processing-order) of submodules and main repositories correct and the log readable.
+* **Questions with a time limit:** when a password or a decision is needed, the operation waits for your answer: up to 5 minutes for a password or passphrase, and 15 minutes for the [Large File Check](Large-File-Check). Without an answer, the repository is skipped, so AGm never hangs.
+* **Clean stop:** **🛑 Stop** ends Git together with all its helper programs (such as `ssh.exe`), so no file stays locked.
+
+---
+
+## Closing AGm during an operation
+
+If you close AGm while an operation is still running, AGm asks:
+
+> A Git operation is still running. Abort it and exit?
+
+* **Yes** stops the operation and closes AGm.
+* **No** keeps AGm open, and the operation continues.
+
+---
+
 ## Result per repository
 
 Every repository ends with **✅ Done** or **❌ Finished with errors**. At the end of the whole run AGm prints a line with the date and time, then refreshes the status colours of all profiles.

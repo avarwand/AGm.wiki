@@ -4,6 +4,18 @@ AGm can tell you when a new version is available on GitHub. **Nothing is downloa
 
 ---
 
+## Update with WinGet
+
+If you installed AGm with WinGet, one command updates it:
+
+```powershell
+winget upgrade --id Avarwand.AGm -e
+```
+
+`winget upgrade` without a name lists every installed program that has an update, AGm included. A new AGm version appears in WinGet a little later than on GitHub, because Microsoft validates it first. See [Installation](Installation#option-1-winget-recommended).
+
+---
+
 ## Check manually
 
 1. Open **Help → Manual and Info**.
@@ -42,7 +54,7 @@ Tick **Check for updates automatically at startup** in **Help → Manual and Inf
 | **Later** | Closes the window, you are reminded again next time |
 | **Skip this version** | This version is not shown again by the automatic check. A newer one is. |
 
-Install the new version as described in [Installation](Installation). Your profiles and settings are kept.
+Install the new version as described in [Installation](Installation), or run `winget upgrade --id Avarwand.AGm -e`. Your profiles and settings are kept.
 
 ---
 

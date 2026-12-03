@@ -1,13 +1,14 @@
 # Installation
 
-AGm is a Windows application. It is available in two forms:
+AGm is a Windows application. You can get it in three ways:
 
-| Form | Description |
+| Way | Description |
 |---|---|
+| **WinGet** (recommended) | One command installs AGm, and one command updates it later. **WinGet Verified** ✅ |
 | **MSI installer** | Installs AGm with a Start menu entry and can be removed via *Settings → Apps* |
 | **Portable EXE** | A single file, no installation needed. Ideal for USB sticks or computers without admin rights. |
 
-Download both from the [Releases page](https://github.com/avarwand/AGm/releases).
+The MSI installer and the Portable EXE are on the [Releases page](https://github.com/avarwand/AGm/releases).
 
 ---
 
@@ -28,11 +29,41 @@ At the bottom right of the main window AGm shows whether Git was found:
 
 ---
 
-## Option 1: MSI installer
+## Option 1: WinGet (recommended)
 
-1. Download the `.msi` file from the [Releases page](https://github.com/avarwand/AGm/releases).
-2. Double-click it and follow the setup wizard.
-3. Start AGm from the Start menu.
+AGm is available in **WinGet**, the Windows Package Manager that comes with Windows 10 and Windows 11.
+
+> ✅ **WinGet Verified**: AGm is published in Microsoft's official WinGet community repository. Every version there has passed Microsoft's automatic validation (manifest check, installer test and malware scan) before it is published.
+
+**Install:** open **Terminal**, **PowerShell** or **Command Prompt** and run:
+
+```powershell
+winget install --id Avarwand.AGm -e
+```
+
+You don't need to download or extract anything.
+
+| Task | Command |
+|---|---|
+| Install | `winget install --id Avarwand.AGm -e` |
+| Update to the newest version | `winget upgrade --id Avarwand.AGm -e` |
+| Show details and the version WinGet offers | `winget show --id Avarwand.AGm -e` |
+| Uninstall | `winget uninstall --id Avarwand.AGm -e` |
+
+`-e` (`--exact`) makes sure exactly this package is used.
+
+> ℹ️ A new AGm version appears in WinGet a little later than on GitHub, because Microsoft validates every version first. `winget show` tells you which version WinGet currently offers. If you want a newer build right away, use the [Releases page](https://github.com/avarwand/AGm/releases).
+
+Your profiles and settings are kept when you update or uninstall, because they are stored separately in your user folder (see [Configuration File](Configuration-File)).
+
+---
+
+## Option 2: MSI installer
+
+1. Download the installer from the [Releases page](https://github.com/avarwand/AGm/releases).
+2. If the download is an archive, extract it first with **[7-Zip](https://www.7-zip.org/download.html)** or **[WinRAR](https://www.win-rar.com/download.html?&L=0)**.
+3. Double-click the `.msi` file and follow the setup wizard.
+4. Start AGm from the Start menu.
 
 **Update:** run the MSI of the new version. Your profiles and settings are kept, because they are stored separately in your user folder (see [Configuration File](Configuration-File)).
 
@@ -40,11 +71,12 @@ At the bottom right of the main window AGm shows whether Git was found:
 
 ---
 
-## Option 2: Portable EXE
+## Option 3: Portable EXE
 
-1. Download the `.exe` file from the [Releases page](https://github.com/avarwand/AGm/releases).
-2. Put it into any folder, for example `C:\Tools\AGm\`.
-3. Double-click it.
+1. Download the Portable version from the [Releases page](https://github.com/avarwand/AGm/releases).
+2. If the download is an archive, extract it first with **[7-Zip](https://www.7-zip.org/download.html)** or **[WinRAR](https://www.win-rar.com/download.html?&L=0)**.
+3. Put the `.exe` file into any folder, for example `C:\Tools\AGm\`.
+4. Double-click it.
 
 **Update:** replace the EXE with the new version. Your profiles and settings are kept.
 

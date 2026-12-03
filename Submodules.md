@@ -72,3 +72,5 @@ Read-only files are handled automatically.
 * if an AGm profile pointed to the removed submodule folder, it is removed automatically.
 
 This cannot be undone, so AGm asks for confirmation first.
+
+> ⚠️ **Known issue in 1.5.2.1:** Submodule Remove fails when the submodule's folder name contains spaces. See [Troubleshooting](Troubleshooting#submodule-remove-fails-when-the-folder-name-contains-spaces) for the commands to remove it by hand.

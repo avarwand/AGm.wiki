@@ -35,6 +35,8 @@ The repositories of all your profiles are read in the background, so the window 
 | **🗑 Remove** | Remove `user.name` and `user.email` from the selected scope |
 | **↺ Refresh** | Read all identities again |
 
+**Double-click** a row to edit that identity.
+
 ---
 
 ## Set or change an identity

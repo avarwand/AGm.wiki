@@ -34,6 +34,20 @@ These buttons work on **selected** rows (click the row), not on checked ones. **
 
 A checked repository has uncommitted changes (red). Commit or stash them first. Also exactly one repository must be checked.
 
+### Submodule Remove fails when the folder name contains spaces
+
+**Known issue in 1.5.2.1:** for a submodule such as `Software/A PDF Converter`, Submodule Remove reads only part of the name (the log shows names like `Softw`), and the 7 steps fail. Nothing is deleted.
+
+Until a version with the fix is available, remove the submodule in the [CLI Window](CLI-Window) of the main repository. Keep the double quotes around the path:
+
+```
+git submodule deinit -f -- "Software/A PDF Converter"
+git rm -f -- "Software/A PDF Converter"
+rmdir /s /q ".git\modules\Software\A PDF Converter"
+```
+
+Then commit the change with **📦 Stage & Commit**.
+
 ### The tag box is grey
 
 More than one repository is checked. Tags work with exactly one repository.
@@ -50,9 +64,28 @@ Open **Help → Settings… → 🖥 Display**, choose a smaller **Interface siz
 
 Fixed in 1.5.2.1: AGm marks the repositories of its profiles as safe automatically. Click **Refresh**. If the error still appears, update Git for Windows.
 
+---
+
+## Installation and updates
+
 ### "Check for Updates" shows an error
 
 AGm could not reach GitHub. Check your internet connection, firewall or proxy, and try again later. You can always look at the [Releases page](https://github.com/avarwand/AGm/releases) yourself.
+
+### WinGet: "No package found matching input criteria"
+
+Update the WinGet sources, then try again:
+
+```powershell
+winget source update
+winget install --id Avarwand.AGm -e
+```
+
+If `winget` itself is not found, install or update **App Installer** from the Microsoft Store.
+
+### WinGet installs an older version than the Releases page
+
+A new version appears in WinGet a little later, because Microsoft validates it first. Check with `winget show --id Avarwand.AGm -e`, or install the newest build from the [Releases page](https://github.com/avarwand/AGm/releases).
 
 ---
 

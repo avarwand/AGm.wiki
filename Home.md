@@ -10,7 +10,13 @@
 Check the repositories you want, click an operation (Status, Pull, Push, Stage → Commit → Push, …) and AGm runs it on every checked repository, one after the other, with a coloured live log and a progress bar.
 
 
-**Download:** [Releases page](https://github.com/avarwand/AGm/releases/tag/v1.5.2.1)
+**Install with WinGet** (WinGet Verified ✅):
+
+```powershell
+winget install --id Avarwand.AGm -e
+```
+
+**Download:** [Releases page](https://github.com/avarwand/AGm/releases/tag/v1.5.2.1) (Installer and Portable version). See [Installation](Installation).
 
 ---
 
@@ -18,6 +24,7 @@ Check the repositories you want, click an operation (Status, Pull, Push, Stage �
 
 | Area | Highlights |
 |---|---|
+| **Installation** | **WinGet** (`winget install --id Avarwand.AGm -e`, WinGet Verified), MSI installer or Portable EXE. |
 | **Profiles** | Add, edit, remove and bulk-import repositories. Live colouring: 🟢 clean, 🔴 uncommitted changes. Search and quick filters. |
 | **Batch Git operations** | Status, Branches, Log, Blame, Diff, Diff Stat, Pull (3 modes), Push, Fetch, Stage, Commit, Stash, full workflows. |
 | **Commit and tags** | Automatic date/time commit message or your own message, optional tag on the new commit or on the current commit. |
@@ -33,6 +40,7 @@ Check the repositories you want, click an operation (Status, Pull, Push, Stage �
 | **Customisation** | Fonts, sizes, line spacing, colours, CLI opacity, and **Interface size** for small screens, all saved in the config file. |
 | **Updates** | **Check for Updates** button and an optional automatic check at startup. |
 | **USB and exFAT drives** | Repositories on exFAT / FAT32 drives work without "dubious ownership" errors. |
+| **Never freezes** | All Git work runs in the background, and the status of all repositories is checked in parallel. |
 
 ---
 

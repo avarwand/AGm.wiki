@@ -8,6 +8,20 @@ Yes, download it from the [Releases page](https://github.com/avarwand/AGm/releas
 
 AGm is made for Windows 10 and Windows 11. It is available as an MSI installer and as a portable EXE, see [Installation](Installation).
 
+### Can I install AGm with WinGet?
+
+Yes. AGm is **WinGet Verified**. Run:
+
+```powershell
+winget install --id Avarwand.AGm -e
+```
+
+Update later with `winget upgrade --id Avarwand.AGm -e`. See [Installation](Installation#option-1-winget-recommended).
+
+### What does "WinGet Verified" mean?
+
+AGm is published in Microsoft's official WinGet community repository. Before a version is published there, Microsoft checks it automatically: the manifest, an installation test and a malware scan.
+
 ### Does AGm replace Git?
 
 No. AGm runs the real `git` command in the background. Everything it does, you could also do in a terminal, and your repositories stay normal Git repositories.
@@ -47,6 +61,10 @@ Only when you use a function that needs it. **Pull, Push, Fetch, Clone** and the
 ### AGm is too big for my laptop screen
 
 AGm shrinks automatically on small screens. If you want it even smaller or larger, choose an **Interface size** in **Help → Settings… → 🖥 Display** and restart AGm. See [Settings](Settings#-display).
+
+### Can I keep working while AGm runs a long Push or Clone?
+
+Yes. All Git work runs in the background, so the window stays responsive. Buttons that would start a second operation are disabled until the current one finishes, and **🛑 Stop** is always available. See [Git Operations](Git-Operations#background-processing).
 
 ### Where are my settings?
 

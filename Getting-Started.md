@@ -2,6 +2,8 @@
 
 This page takes you from an empty AGm to your first batch push in about five minutes.
 
+> Not installed yet? Run `winget install --id Avarwand.AGm -e`, or see [Installation](Installation) for the Installer and Portable version.
+
 ---
 
 ## 1. Set your Git identity
