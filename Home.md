@@ -16,7 +16,7 @@ Check the repositories you want, click an operation (Status, Pull, Push, Stage â
 winget install --id Avarwand.AGm -e
 ```
 
-**Download:** [Releases page](https://github.com/avarwand/AGm/releases/tag/v1.5.2.1) (Installer and Portable version). See [Installation](Installation).
+**Download:** [Releases page](https://github.com/avarwand/AGm/releases/latest) (Installer and Portable version). See [Installation](Installation).
 
 ---
 

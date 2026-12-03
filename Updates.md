@@ -23,7 +23,7 @@ winget upgrade --id Avarwand.AGm -e
 
 AGm asks GitHub for the latest release (`api.github.com`). While it checks, a small *Checking for updates…* window is shown.
 
-* If you already have the newest version: *You have the latest version (v1.5.2.1).*
+* If you already have the newest version: *You have the latest version (v1.5.3.1).*
 * If a newer version exists, the update window opens (see below).
 
 ---
@@ -45,7 +45,7 @@ Tick **Check for updates automatically at startup** in **Help → Manual and Inf
 | Shows | Example |
 |---|---|
 | **New version** | v1.6.0.0 |
-| **Installed version** | v1.5.2.1 |
+| **Installed version** | v1.5.3.1 |
 | **Release date** | 20 November 2026 |
 
 | Button | Effect |
